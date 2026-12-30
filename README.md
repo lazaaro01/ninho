@@ -58,7 +58,9 @@ pnpm preview
 
 O build gera `dist/`, que pode ser publicado em uma hospedagem estática. Para hospedar em um subdiretório, use `pnpm run build --base=/subdiretorio/`. O favicon e as ilustrações respeitam essa base.
 
-Na hospedagem, configure o fallback de SPA para servir `index.html` nas rotas da aplicação, incluindo `/app`. O servidor Vite já fornece esse comportamento no desenvolvimento e no preview.
+Na Vercel, o arquivo `vercel.json` já configura o build, o diretório `dist/` e o fallback de SPA para servir `index.html` nas rotas da aplicação, incluindo `/app`. Em outras hospedagens, configure esse mesmo fallback. O servidor Vite já fornece esse comportamento no desenvolvimento e no preview.
+
+As imagens de `public/` são versionadas como arquivos comuns do Git para chegar completas ao deploy, sem depender de suporte a Git LFS na hospedagem. O build verifica se há ponteiros LFS nos recursos públicos e interrompe a publicação com uma mensagem clara caso encontre algum. As capturas de documentação em `docs/` continuam usando LFS.
 
 O bloqueio de indexação está em `index.html` e `public/robots.txt`.
 
