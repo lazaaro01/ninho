@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Nunito", sans-serif;
+  --color-ink: #201d1a;
+  --color-muted: #635750;
+  --color-brand: #087b70;
+  --color-deep: #12685f;
+  --color-paper: #fffaf2;
+  --color-line: #ecdfd1;
+  --color-mint: #d5f5ef;
+  --color-cream: #fffdf8;
+  --color-aqua: #b7eee5;
+  --color-salmon: #ffd7cd;
+  --color-butter: #ffe5a0;
+  --color-cocoa: #25201c;
+  --shadow-card: 0 5px 16px #76523912;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    color: var(--color-ink);
+    background: var(--color-paper);
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  dialog::backdrop {
+    background: #29221e70;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role="button"], [role="tab"]):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
