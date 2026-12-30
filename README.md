@@ -12,15 +12,17 @@ Prints reais do projeto em execução. O aplicativo aparece com os dados fictíc
 
 ### Landing page · `/`
 
-Apresentação completa do Ninho, com recursos, explicação de uso e dúvidas frequentes.
+Primeira seção da apresentação do Ninho, com a chamada principal e acesso à caderneta.
 
-![Landing page completa do Ninho](docs/screenshots/landing-page.jpg)
+![Primeira seção da landing page do Ninho](docs/screenshots/landing-page.jpg)
 
-### Aplicativo · `/app`
+### Aplicativo mobile · `/app`
 
-Tela inicial da caderneta, com perfil da criança, próxima vacina, conquistas e resumo da vacinação.
+Tela inicial da caderneta em uma tela mobile, com perfil da criança, próxima vacina, conquistas e navegação inferior. Os dados exibidos são fictícios.
 
-![Tela inicial do aplicativo Ninho com dados de demonstração](docs/screenshots/aplicativo.jpg)
+<p align="center">
+  <img src="docs/screenshots/aplicativo-mobile.jpg" alt="Tela inicial do aplicativo Ninho na versão mobile com dados de demonstração" width="320" />
+</p>
 
 ## Funcionalidades
 
