@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="public/brand/ninho-logo-transparent.png" alt="Logo do Ninho: um coração coral acolhido por um ninho amarelo" width="140" />
-</p>
-
 <h1 align="center">Ninho</h1>
 
 <p align="center">Pequenos cuidados. Grandes histórias.</p>
@@ -10,18 +6,21 @@
 
 Caderneta digital infantil para organizar vacinas, acompanhar o crescimento e guardar conquistas. Desenvolvida com React, TypeScript, Vite e Tailwind CSS, com uma landing page acolhedora e ilustrações em estilo massinha.
 
-## Um pouco do visual
+## Capturas de tela
 
-As imagens abaixo fazem parte da interface do projeto:
+Prints reais do projeto em execução. O aplicativo aparece com os dados fictícios de demonstração.
 
-<table>
-  <tr>
-    <td align="center"><img src="public/ninho/baby.webp" alt="Ilustração infantil utilizada na landing e no perfil da criança" width="140" /><br /><strong>Um cantinho para cada criança</strong></td>
-    <td align="center"><img src="public/ninho/vial.webp" alt="Frasco de vacina em estilo massinha" width="110" /><br /><strong>Vacinas organizadas</strong></td>
-    <td align="center"><img src="public/ninho/ruler.webp" alt="Régua de crescimento em estilo massinha" width="110" /><br /><strong>Cada fase acompanhada</strong></td>
-    <td align="center"><img src="public/ninho/tooth.webp" alt="Primeiro dentinho em estilo massinha" width="110" /><br /><strong>Conquistas para guardar</strong></td>
-  </tr>
-</table>
+### Landing page · `/`
+
+Apresentação completa do Ninho, com recursos, explicação de uso e dúvidas frequentes.
+
+![Landing page completa do Ninho](docs/screenshots/landing-page.jpg)
+
+### Aplicativo · `/app`
+
+Tela inicial da caderneta, com perfil da criança, próxima vacina, conquistas e resumo da vacinação.
+
+![Tela inicial do aplicativo Ninho com dados de demonstração](docs/screenshots/aplicativo.jpg)
 
 ## Funcionalidades
 
