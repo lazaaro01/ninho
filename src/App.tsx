@@ -1,5 +1,6 @@
-import { Guardian, Icon, Nest } from "./art";
+import { Guardian, Icon } from "./art";
 import Clay from "./components/Clay";
+import Logo from "./components/Logo";
 import NinhoModals from "./components/NinhoModals";
 import Photo from "./components/Photo";
 import { artwork, btn, colors, nav, themes, toastStyle } from "./components/theme";
@@ -37,9 +38,7 @@ export default function App() {
   } = controller;
   const brand = (
     <>
-      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-[#008078] shadow-card">
-        <Nest />
-      </span>
+      <Logo />
       <span>
         <span className="block font-display text-[25px] leading-[.95] font-black tracking-[.025em]">
           NINHO
