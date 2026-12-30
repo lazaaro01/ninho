@@ -14,14 +14,14 @@ Prints reais do projeto em execução. O aplicativo aparece com os dados fictíc
 
 Primeira seção da apresentação do Ninho, com a chamada principal e acesso à caderneta.
 
-![Primeira seção da landing page do Ninho](docs/screenshots/landing-page.jpg)
+![Primeira seção da landing page do Ninho](.github/screenshots/landing-page.jpg)
 
 ### Aplicativo mobile · `/app`
 
 Tela inicial da caderneta em uma tela mobile, com perfil da criança, próxima vacina, conquistas e navegação inferior. Os dados exibidos são fictícios.
 
 <p align="center">
-  <img src="docs/screenshots/aplicativo-mobile.jpg" alt="Tela inicial do aplicativo Ninho na versão mobile com dados de demonstração" width="320" />
+  <img src=".github/screenshots/aplicativo-mobile.jpg" alt="Tela inicial do aplicativo Ninho na versão mobile com dados de demonstração" width="320" />
 </p>
 
 ## Funcionalidades
@@ -60,7 +60,7 @@ O build gera `dist/`, que pode ser publicado em uma hospedagem estática. Para h
 
 Na Vercel, o arquivo `vercel.json` já configura o build, o diretório `dist/` e o fallback de SPA para servir `index.html` nas rotas da aplicação, incluindo `/app`. Em outras hospedagens, configure esse mesmo fallback. O servidor Vite já fornece esse comportamento no desenvolvimento e no preview.
 
-As imagens de `public/` são versionadas como arquivos comuns do Git para chegar completas ao deploy, sem depender de suporte a Git LFS na hospedagem. O build verifica se há ponteiros LFS nos recursos públicos e interrompe a publicação com uma mensagem clara caso encontre algum. As capturas de documentação em `docs/` continuam usando LFS.
+As imagens de `public/` são versionadas como arquivos comuns do Git para chegar completas ao deploy, sem depender de suporte a Git LFS na hospedagem. O build verifica se há ponteiros LFS nos recursos públicos e interrompe a publicação com uma mensagem clara caso encontre algum. As capturas do README em `.github/screenshots/` continuam usando LFS.
 
 O bloqueio de indexação está em `index.html` e `public/robots.txt`.
 
@@ -74,7 +74,7 @@ O bloqueio de indexação está em `index.html` e `public/robots.txt`.
 - `src/routing/`: identificação das rotas da apresentação e da caderneta.
 - `src/components/`: componentes visuais e modais.
 - `public/brand/`: logo do Ninho em PNG transparente.
-- `docs/branding.md`: documentação e prompts da identidade visual.
+- `.github/screenshots/`: prints da landing page e do aplicativo mobile utilizados neste README.
 - `tests/`: testes de persistência e rotas.
 
 ## Dados locais
