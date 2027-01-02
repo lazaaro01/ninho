@@ -27,6 +27,7 @@ Tela inicial da caderneta em uma tela mobile, com perfil da criança, próxima v
 ## Funcionalidades
 
 - Landing page em `/`, com apresentação dos recursos e dúvidas frequentes expansíveis.
+- Política de privacidade em `/privacidade`, com acesso pelo footer da landing e pelas configurações da caderneta.
 - Caderneta em `/app`, com cadastro e alternância entre perfis de crianças.
 - Vacinação organizada por idade, situação, histórico e lembretes internos.
 - Registros de crescimento, gráficos de peso e altura, consultas e sono.
@@ -46,6 +47,8 @@ pnpm dev
 O servidor fica disponível em http://127.0.0.1:8443. A variável `PORT` permite escolher outra porta.
 
 A apresentação do Ninho fica em `/`, e a caderneta em `/app`. Os botões da apresentação abrem o aplicativo, que continua usando os mesmos registros locais. As dúvidas frequentes podem ser expandidas na própria landing page.
+
+A página `/privacidade` descreve o funcionamento atual: registros locais, opções de exclusão e exportação, limitações da versão, serviços externos e contato do responsável pelo projeto.
 
 ## Verificação e publicação
 

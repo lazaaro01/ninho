@@ -35,7 +35,13 @@ const questions = [
   },
 ];
 
-export default function LandingPage({ appHref }: { appHref: string }) {
+export default function LandingPage({
+  appHref,
+  privacyHref,
+}: {
+  appHref: string;
+  privacyHref: string;
+}) {
   return (
     <div className="overflow-x-clip bg-paper text-ink">
       <a
@@ -335,12 +341,20 @@ export default function LandingPage({ appHref }: { appHref: string }) {
             <br />
             Com espaço para todo o carinho do mundo.
           </p>
-          <a
-            href={appHref}
-            className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-deep hover:underline"
-          >
-            Abrir minha caderneta <Icon name="right" width="15" height="15" />
-          </a>
+          <nav aria-label="Links do rodapé" className="flex flex-col items-start gap-1">
+            <a
+              href={appHref}
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-deep hover:underline"
+            >
+              Abrir minha caderneta <Icon name="right" width="15" height="15" />
+            </a>
+            <a
+              href={privacyHref}
+              className="inline-flex min-h-11 items-center text-sm font-semibold text-muted hover:text-deep hover:underline"
+            >
+              Política de privacidade
+            </a>
+          </nav>
         </div>
         <p className="mx-auto max-w-[1200px] border-t border-line px-5 py-5 text-[11px] leading-relaxed text-muted sm:px-8">
           Ninho · Caderneta digital. Uma ajuda na organização dos cuidados, sem substituir a

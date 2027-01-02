@@ -1,5 +1,6 @@
 import App from "./App";
 import LandingPage from "./pages/LandingPage";
+import PrivacyPage from "./pages/PrivacyPage";
 import { resolveRoute, sitePaths } from "./routing/routes";
 
 export default function SiteRouter() {
@@ -7,7 +8,8 @@ export default function SiteRouter() {
   const route = resolveRoute(window.location.pathname, import.meta.env.BASE_URL);
 
   if (route === "app") return <App />;
-  if (route === "landing") return <LandingPage appHref={paths.app} />;
+  if (route === "landing") return <LandingPage appHref={paths.app} privacyHref={paths.privacy} />;
+  if (route === "privacy") return <PrivacyPage homeHref={paths.home} appHref={paths.app} />;
 
   return (
     <main className="grid min-h-dvh place-content-center gap-5 bg-paper px-6 text-center">

@@ -5,6 +5,7 @@ import Heading from "../components/Heading";
 import Photo from "../components/Photo";
 import { btn, link, outline, panel } from "../components/theme";
 import type { Page } from "../domain/types";
+import { sitePaths } from "../routing/routes";
 
 export default function MorePage({ model }: { model: NinhoViewModel }) {
   const {
@@ -90,10 +91,13 @@ export default function MorePage({ model }: { model: NinhoViewModel }) {
         <section className={`${panel} grid gap-2 p-5`}>
           <h2 className="font-display text-xl font-black">Privacidade e segurança</h2>
           <p className="text-sm text-muted">
-            Este protótipo não possui conta nem envia seus dados a um servidor. Os registros são
-            salvos neste navegador e permanecem ao recarregar. Limpar os dados do navegador remove
-            os registros.
+            Os registros da família ficam neste navegador, sem conta ou sincronização com um
+            servidor. Limpar os dados do site remove os registros. Consulte a política para saber
+            também sobre a hospedagem e os serviços externos utilizados.
           </p>
+          <a href={sitePaths(import.meta.env.BASE_URL).privacy} className={`${link} w-fit`}>
+            Política de privacidade <Icon name="right" width="16" />
+          </a>
           <button className={`${link} w-fit`} onClick={() => go("export")}>
             Exportar dados de vacinação <Icon name="right" width="16" />
           </button>
